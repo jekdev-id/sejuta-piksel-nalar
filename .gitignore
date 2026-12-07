@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.wrangler/
+.wrangler-state*/
+.dev.vars*
+!.dev.vars.example
+.env
+wrangler.public.toml
+wrangler.grid.toml
+seed/
+*.sqlite

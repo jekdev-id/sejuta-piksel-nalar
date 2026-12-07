@@ -1,0 +1,15 @@
+{
+  "name": "sejuta-piksel-nalar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Grid 1.000.000 piksel: pasang logo/promo di kotak piksel, bayar QRIS, ditinjau admin. Cloudflare Pages + D1 + KV + Workers AI.",
+  "license": "MIT",
+  "author": "JekDev (https://github.com/jekdev-id)",
+  "type": "module",
+  "scripts": {
+    "build": "bash tools/build.sh all",
+    "test": "node test/qris.test.mjs && node test/chat.test.mjs",
+    "dev": "bash tools/dev.sh public 8788"
+  },
+  "devDependencies": { "wrangler": "^4.170.0" }
+}

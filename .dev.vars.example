@@ -1,0 +1,7 @@
+# Opsional — salin jadi .dev.vars untuk pengembangan lokal (jangan di-commit)
+# Salt untuk hash IP anti-spam (isi string acak panjang)
+IP_SALT=ganti-dengan-string-acak
+# Opsional: kunci server Cloudflare Turnstile (anti-robot). Kosongkan untuk mematikan.
+TURNSTILE_KEY=
+# Opsional: matikan AI chat dan pakai jawaban FAQ saja
+CHAT_OFF=0
