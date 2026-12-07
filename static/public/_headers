@@ -1,0 +1,6 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://embed.tawk.to https://*.tawk.to https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://*.tawk.to https://fonts.googleapis.com; img-src 'self' data: blob: https:; font-src 'self' data: https://*.tawk.to https://fonts.gstatic.com; connect-src 'self' https://embed.tawk.to https://*.tawk.to wss://*.tawk.to; frame-src https://www.youtube-nocookie.com https://www.youtube.com https://www.tiktok.com https://*.tawk.to https://challenges.cloudflare.com; media-src 'self' https://*.tawk.to; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000
